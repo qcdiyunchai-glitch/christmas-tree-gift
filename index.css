@@ -137,8 +137,10 @@ a { color: inherit; text-decoration: none; }
   background: #10251e;
   border: 1px solid #edcd8b46;
 }
-.tree-viewport, .scene-preview { position: absolute; inset: 0; width: 100%; height: 100%; }
+.tree-viewport, .scene-preview, .tree-canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .scene-preview { object-fit: cover; }
+.tree-canvas[data-ready=false] { opacity: 0; }
+.tree-canvas { transition: opacity .25s ease; }
 .tree-viewport canvas { cursor: grab; }
 .tree-viewport canvas:active { cursor: grabbing; }
 .tree-stage::after {

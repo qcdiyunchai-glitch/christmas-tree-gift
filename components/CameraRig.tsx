@@ -166,7 +166,7 @@ const CameraRig: React.FC = () => {
     if (treeState === TreeMorphState.RIDE_FIREWORK && controlsRef.current) {
       controlsRef.current.enabled = false;
       // Move smoothly to the default assembly view
-      controlsRef.current.setLookAt(0, 6, 50, 0, 0, 0, true);
+      controlsRef.current.setLookAt(0, 6, 46, 0, -2.6, 0, true);
     }
   }, [treeState]);
 
@@ -177,7 +177,7 @@ const CameraRig: React.FC = () => {
       rideStartTime.current = null;
       fireworkStartTime.current = null;
       ribbonFinishTime.current = null;
-      controlsRef.current.setLookAt(0, 6, 50, 0, 0, 0, true);
+      controlsRef.current.setLookAt(0, 6, 46, 0, -2.6, 0, true);
     }
   }, [treeState]);
 
